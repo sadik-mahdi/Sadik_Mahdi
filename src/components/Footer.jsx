@@ -9,7 +9,7 @@ import { useMagnetic } from "../hooks/useMagnetic";
  * - Staggered socials with hover scaling and magnetic sweeps
  */
 export default function Footer() {
-  const marqueeText = "NADHIR.DEV • SOFTWARE DEVELOPER • BUILDING THE FUTURE • ";
+  const marqueeText = "Sadik.DEV • SOFTWARE DEVELOPER • BUILDING THE FUTURE • ";
 
   return (
     <footer className="w-full border-t border-slate-200 dark:border-slate-800 py-12 relative z-10 overflow-hidden transition-colors duration-300">
@@ -28,13 +28,13 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">
         {/* Brand */}
         <div className="text-xl font-extrabold tracking-tight select-none">
-          <span className="text-primary">Nadhir</span>
+          <span className="text-primary">Sadik</span>
           <span className="text-slate-900 dark:text-white transition-colors">.dev</span>
         </div>
 
         {/* Copyright */}
         <p className="text-slate-500 text-sm">
-          © 2024 Nadhir.dev. All rights reserved.
+          © 2024 Sadik.dev. All rights reserved.
         </p>
 
         {/* Social Redirect Links */}

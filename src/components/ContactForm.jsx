@@ -127,7 +127,7 @@ export default function ContactForm() {
                     Message Sent!
                   </h3>
                   <p className="text-slate-500 dark:text-slate-400 max-w-sm text-sm">
-                    Thanks for reaching out, {form.firstName}. Your inquiry has been received, Nadhir will contact you shortly.
+                    Thanks for reaching out, {form.firstName}. Your inquiry has been received, Sadik will contact you shortly.
                   </p>
                 </motion.div>
               ) : (

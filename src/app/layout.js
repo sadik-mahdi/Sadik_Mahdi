@@ -12,7 +12,7 @@ const inter = Inter({
 });
 
 export const metadata = {
-  title: "Nadhir.dev | Software Developer Portfolio",
+  title: "Sadik.dev | Software Developer Portfolio",
   description: "Building seamless digital experiences with modern technologies. I specialize in turning complex problems into elegant, user-centric solutions.",
 };
 
