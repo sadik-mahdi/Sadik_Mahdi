@@ -1,0 +1,123 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #6366f1;
+  --color-secondary: #a855f7;
+  --color-background-light: #f8fafc;
+  --color-background-dark: #0F172A;
+  --color-card-dark: #1E293B;
+
+  --font-display: "Inter", sans-serif;
+  --radius-DEFAULT: 0.75rem;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Hide default cursor on desktop screens to allow CustomCursor to draw trailing rings */
+@media (min-width: 768px) {
+  html, body, a, button, input, select, textarea, [data-cursor="pointer"] {
+    cursor: none !important;
+  }
+}
+
+/* Material symbols adjustments */
+.material-icons-round {
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+/* Lenis Smooth Scroll behaviors */
+html.lenis, html.lenis body {
+  height: auto;
+}
+.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis-stopped {
+  overflow: hidden;
+}
+
+/* Custom premium class styles */
+.gradient-text {
+  background: linear-gradient(to right, #6366f1, #a855f7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+.skill-card {
+  border: 1px solid rgba(99, 102, 241, 0.15);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.skill-card:hover {
+  border-color: rgba(168, 85, 247, 0.45);
+  transform: translateY(-4px) rotate(2deg);
+  box-shadow: 0 12px 24px -10px rgba(99, 102, 241, 0.15);
+}
+
+.timeline-line::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(to bottom, #6366f1, #a855f7);
+}
+
+/* Blinking typewriter cursor keyframe */
+@keyframes cursor-blink {
+  50% { border-color: transparent; }
+}
+.typewriter-cursor {
+  border-right: 2px solid #6366f1;
+  animation: cursor-blink 0.75s step-end infinite;
+}
+
+/* Sliding text marquee loop */
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 25s linear infinite;
+}
+
+/* Button shine sweep animation keyframes */
+@keyframes shine-sweep {
+  0% { left: -100%; }
+  100% { left: 200%; }
+}
+.btn-shine-sweep {
+  position: relative;
+  overflow: hidden;
+}
+.btn-shine-sweep::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.3) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  transform: skewX(-25deg);
+  pointer-events: none;
+}
+.btn-shine-sweep:hover::before {
+  animation: shine-sweep 0.85s ease-in-out;
+}
